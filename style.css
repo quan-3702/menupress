@@ -68,3 +68,6 @@ input[type=range] { width: 100%; accent-color: var(--acc); }
 }
 @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
 .top-btns select.tb { width: auto; max-width: 260px; }
+
+.pic-list { display: grid; gap: 6px; margin-top: 4px; }
+.pic-row { display: grid; grid-template-columns: 1fr 150px; align-items: center; gap: 8px; font-size: 14px; }

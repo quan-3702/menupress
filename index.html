@@ -48,12 +48,14 @@
         <label class="field">Name<input id="name" type="text" maxlength="60" placeholder="Phở Sài Gòn"></label>
         <label class="field">Small line under the name<input id="tagline" type="text" maxlength="90" placeholder="Fresh Vietnamese kitchen since 1998"></label>
         <label class="field">Address, phone, opening hours<input id="footer" type="text" maxlength="160" placeholder="123 Main St · (555) 123-4567 · Mon–Sun 10am–9pm"></label>
-        <div class="row"><span class="field">Logo <span class="pro-tag">PRO</span></span><span><button id="logoPick" class="ghost small">🖼 Choose…</button> <button id="logoClear" class="ghost small" hidden>✕</button></span></div>
+        <div class="row"><span class="field">Logo <span class="pro-tag">PRO</span></span><span><button id="logoPick" class="ghost small">🖼 Choose…</button> <button id="logoClear" class="ghost small" hidden>✕ Remove logo</button></span></div>
       </section>
       <section class="tool">
         <h2>📋 The menu</h2>
         <textarea id="text" rows="16" spellcheck="true"></textarea>
         <p class="hint"><code># Starters</code> starts a section. Then one dish per line: <code>Name | price | short description</code>. A line starting with <code>&gt;</code> is a small note under the section.</p>
+        <label class="field">Pictures next to section titles <span class="pro-tag">PRO</span><select id="picsSel"><option value="">None</option><option value="auto">Yes – 🍕 Pizza, 🍔 Burgers, 🥤 Drinks…</option></select></label>
+        <div id="picList" class="pic-list" hidden></div>
       </section>
       <section class="tool">
         <h2>🎨 Look</h2>
